@@ -19,7 +19,6 @@ Tested on the Mali-G76 (Galaxy S10e, Exynos 9820) and the Mali-G72 (Galaxy Tab S
 - 64-bit floats in software, viewport arrays, cull distances, query buffer objects and indirect
   draw parameters.
 - Presentation through Android's gralloc.
-- Minecraft Java through MojoLauncher's Panfrost renderer.
 
 Not done yet: a geometry shader together with tessellation, a tessellation evaluation shader
 without a control shader, transform feedback from a geometry or tessellation shader, and
